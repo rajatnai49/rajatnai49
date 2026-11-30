@@ -1,8 +1,8 @@
 <blockquote>
 <!-- QUOTE_START -->
-I got loyalty, got royalty inside my DNA.
+Love yours.
 <br>
-<i>— Kendrick Lamar</i>
+<i>— J. Cole</i>
 <!-- QUOTE_END -->
 </blockquote>
 
