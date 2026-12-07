@@ -1,6 +1,6 @@
 <blockquote>
 <!-- QUOTE_START -->
-Love yours.
+Everybody dies, but not everybody lives.
 <br>
 <i>— J. Cole</i>
 <!-- QUOTE_END -->
