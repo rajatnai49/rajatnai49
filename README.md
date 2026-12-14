@@ -1,6 +1,6 @@
 <blockquote>
 <!-- QUOTE_START -->
-Everybody dies, but not everybody lives.
+There's beauty in the struggle.
 <br>
 <i>— J. Cole</i>
 <!-- QUOTE_END -->
