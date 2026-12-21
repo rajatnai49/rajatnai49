@@ -1,8 +1,8 @@
 <blockquote>
 <!-- QUOTE_START -->
-There's beauty in the struggle.
+You can't tell me nothing.
 <br>
-<i>— J. Cole</i>
+<i>— Kanye West</i>
 <!-- QUOTE_END -->
 </blockquote>
 
