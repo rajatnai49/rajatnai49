@@ -1,8 +1,8 @@
 <blockquote>
 <!-- QUOTE_START -->
-You can't tell me nothing.
+I got a lot of shit to say.
 <br>
-<i>— Kanye West</i>
+<i>— J. Cole</i>
 <!-- QUOTE_END -->
 </blockquote>
 
